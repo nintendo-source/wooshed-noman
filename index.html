@@ -1,0 +1,3006 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090a0b">
+<meta name="description" content="Noman Siddiky — Relationship Adviser. Private, compassionate relationship guidance and personal advisory sessions.">
+<title>Noman Siddiky | Relationship Adviser</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg:#090a0b;
+  --bg2:#101112;
+  --panel:#141516;
+  --panel2:#191a1b;
+  --gold:#c9a96e;
+  --gold2:#e4c994;
+  --cream:#f1e9dc;
+  --muted:#99958e;
+  --line:rgba(201,169,110,.18);
+  --green:#9eb69a;
+  --serif:'Cormorant Garamond',serif;
+  --sans:'DM Sans',sans-serif;
+  --radius:18px;
+}
+
+* {box-sizing:border-box;margin:0;padding:0}
+
+html {scroll-behavior:smooth;scroll-padding-top:100px}
+
+body {
+  background:var(--bg);
+  color:var(--cream);
+  font-family:var(--sans);
+  overflow-x:hidden;
+  line-height:1.7;
+}
+
+body.bn {
+  font-family:'Hind Siliguri',sans-serif;
+}
+
+body.bn .serif,
+body.bn h1,body.bn h2,body.bn h3 {
+  font-family:'Hind Siliguri',sans-serif;
+}
+
+button,input,textarea,select {font:inherit}
+button {cursor:pointer}
+a {color:inherit;text-decoration:none}
+
+::selection {background:var(--gold);color:#090a0b}
+
+#particles {
+  position:fixed;
+  inset:0;
+  width:100%;
+  height:100%;
+  pointer-events:none;
+  z-index:0;
+  opacity:.7;
+}
+
+.site {
+  position:relative;
+  z-index:1;
+}
+
+.container {
+  width:min(1160px,calc(100% - 44px));
+  margin:auto;
+}
+
+.gold {color:var(--gold)}
+.muted {color:var(--muted)}
+
+.serif {
+  font-family:var(--serif);
+  font-weight:500;
+}
+
+.eyebrow {
+  display:inline-flex;
+  align-items:center;
+  gap:12px;
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:3px;
+  text-transform:uppercase;
+  font-weight:700;
+}
+
+.eyebrow:before {
+  content:"";
+  width:28px;
+  height:1px;
+  background:var(--gold);
+}
+
+.section-heading {
+  font-family:var(--serif);
+  font-size:clamp(42px,5vw,66px);
+  line-height:1.08;
+  font-weight:500;
+  margin-top:17px;
+}
+
+.section-desc {
+  color:var(--muted);
+  font-size:14px;
+  max-width:520px;
+  margin-top:17px;
+}
+
+.center {text-align:center}
+.center .section-desc {margin-inline:auto}
+.center .eyebrow {justify-content:center}
+
+/* Navigation */
+
+header {
+  position:sticky;
+  top:0;
+  z-index:20;
+  background:rgba(9,10,11,.88);
+  backdrop-filter:blur(20px);
+  border-bottom:1px solid var(--line);
+}
+
+.nav {
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo-mark {
+  width:39px;
+  height:39px;
+  border:1px solid var(--gold);
+  display:grid;
+  place-items:center;
+  color:var(--gold);
+  font-family:var(--serif);
+  font-size:23px;
+}
+
+.logo-text strong {
+  display:block;
+  font-family:var(--serif);
+  font-size:21px;
+  line-height:1.1;
+  font-weight:600;
+  letter-spacing:.5px;
+}
+
+.logo-text span {
+  display:block;
+  font-size:9px;
+  letter-spacing:2px;
+  color:var(--muted);
+  text-transform:uppercase;
+  margin-top:4px;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:30px;
+}
+
+.nav-links a {
+  color:#bdb7ae;
+  font-size:12px;
+  transition:.25s;
+}
+
+.nav-links a:hover {color:var(--gold)}
+
+.nav-actions {
+  display:flex;
+  align-items:center;
+  gap:13px;
+}
+
+.lang-btn {
+  background:transparent;
+  border:1px solid var(--line);
+  color:var(--gold2);
+  padding:9px 13px;
+  font-size:12px;
+  border-radius:5px;
+  transition:.25s;
+}
+
+.lang-btn:hover {background:rgba(201,169,110,.1)}
+
+.menu-btn {
+  display:none;
+  background:none;
+  border:0;
+  color:var(--cream);
+  padding:8px;
+}
+
+.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  padding:14px 23px;
+  background:var(--gold);
+  color:#14110c;
+  border:1px solid var(--gold);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:1px;
+  transition:.3s;
+  border-radius:3px;
+}
+
+.btn:hover {
+  background:var(--gold2);
+  border-color:var(--gold2);
+  transform:translateY(-3px);
+  box-shadow:0 10px 30px rgba(201,169,110,.12);
+}
+
+.btn-outline {
+  background:transparent;
+  color:var(--gold2);
+}
+
+.btn-outline:hover {
+  background:var(--gold);
+  color:#111;
+}
+
+.btn svg {width:16px;height:16px}
+
+/* Christmas decorations */
+
+.festive-lights {
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:37px;
+  pointer-events:none;
+  overflow:hidden;
+  opacity:.7;
+}
+
+.festive-lights svg {width:100%;height:100%}
+
+.light-bulb {
+  animation:glow 2.5s infinite alternate;
+}
+
+.light-bulb:nth-child(even) {animation-delay:1s}
+
+@keyframes glow {
+  from {opacity:.35}
+  to {opacity:1}
+}
+
+.tree {
+  position:absolute;
+  width:70px;
+  height:110px;
+  opacity:.3;
+  pointer-events:none;
+}
+
+.tree svg {width:100%;height:100%}
+
+/* Hero */
+
+.hero {
+  min-height:690px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+  padding:90px 0 100px;
+}
+
+.hero:before {
+  content:"";
+  position:absolute;
+  width:650px;
+  height:650px;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(161,123,67,.10),transparent 68%);
+  right:-160px;
+  top:0;
+  pointer-events:none;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  align-items:center;
+  gap:70px;
+}
+
+.hero-content {position:relative;z-index:2}
+
+.hero-kicker {
+  margin-bottom:24px;
+}
+
+.hero h1 {
+  font-family:var(--serif);
+  font-size:clamp(62px,8vw,100px);
+  font-weight:500;
+  line-height:.94;
+  letter-spacing:-2px;
+}
+
+.hero h1 span {
+  color:var(--gold);
+  display:block;
+  font-style:italic;
+}
+
+.hero-subtitle {
+  color:var(--gold2);
+  font-size:12px;
+  letter-spacing:3px;
+  margin-top:24px;
+  text-transform:uppercase;
+}
+
+.hero-description {
+  color:var(--muted);
+  font-size:14px;
+  max-width:470px;
+  margin:22px 0 32px;
+  line-height:2;
+}
+
+.hero-buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:13px;
+}
+
+.hero-note {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-top:43px;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.hero-note:before {
+  content:"";
+  width:34px;
+  height:1px;
+  background:var(--gold);
+}
+
+.hero-portrait {
+  min-height:475px;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.portrait-frame {
+  width:min(100%,380px);
+  height:450px;
+  position:relative;
+  border:1px solid rgba(201,169,110,.4);
+  background:
+    radial-gradient(ellipse at center,rgba(201,169,110,.12),transparent 68%),
+    linear-gradient(145deg,#1b1a17,#0b0c0d 60%);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+
+.portrait-frame:before,
+.portrait-frame:after {
+  content:"";
+  position:absolute;
+  width:45px;
+  height:45px;
+  border-color:var(--gold);
+  border-style:solid;
+  z-index:2;
+}
+
+.portrait-frame:before {
+  top:13px;left:13px;
+  border-width:1px 0 0 1px;
+}
+
+.portrait-frame:after {
+  bottom:13px;right:13px;
+  border-width:0 1px 1px 0;
+}
+
+.portrait-placeholder {
+  text-align:center;
+  position:relative;
+  z-index:1;
+  padding:30px;
+}
+
+.monogram {
+  width:145px;
+  height:145px;
+  border:1px solid rgba(201,169,110,.55);
+  display:grid;
+  place-items:center;
+  margin:auto auto 28px;
+  font-family:var(--serif);
+  font-size:75px;
+  color:var(--gold);
+  position:relative;
+}
+
+.monogram:after {
+  content:"";
+  position:absolute;
+  inset:8px;
+  border:1px solid rgba(201,169,110,.18);
+}
+
+.portrait-placeholder h2 {
+  font-family:var(--serif);
+  font-size:39px;
+  font-weight:500;
+}
+
+.portrait-placeholder p {
+  color:var(--gold);
+  font-size:9px;
+  letter-spacing:3px;
+  margin-top:9px;
+  text-transform:uppercase;
+}
+
+#profilePhoto {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 30%;
+  display:none;
+  position:absolute;
+  inset:0;
+}
+
+.portrait-label {
+  position:absolute;
+  bottom:25px;
+  left:0;
+  right:0;
+  text-align:center;
+  color:var(--gold2);
+  letter-spacing:3px;
+  font-size:9px;
+  z-index:3;
+  pointer-events:none;
+}
+
+/* Promo */
+
+.promo-strip {
+  background:linear-gradient(90deg,#17140f,#242017,#17140f);
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+  padding:20px;
+  text-align:center;
+}
+
+.promo-strip p {
+  color:var(--gold2);
+  font-size:12px;
+  letter-spacing:1.5px;
+}
+
+.promo-strip strong {color:var(--cream)}
+
+/* Sections */
+
+section.content-section {padding:115px 0}
+
+.section-top {
+  display:flex;
+  justify-content:space-between;
+  align-items:end;
+  gap:25px;
+  margin-bottom:48px;
+}
+
+/* Subjects */
+
+.subject-grid {
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:14px;
+}
+
+.subject-card {
+  text-align:left;
+  min-height:195px;
+  padding:24px 19px;
+  background:var(--panel);
+  border:1px solid var(--line);
+  color:var(--cream);
+  position:relative;
+  transition:.35s;
+  overflow:hidden;
+}
+
+.subject-card:hover,
+.subject-card.active {
+  border-color:var(--gold);
+  background:linear-gradient(145deg,#201d17,#121313);
+  transform:translateY(-5px);
+}
+
+.subject-card.active:after {
+  content:"";
+  position:absolute;
+  height:2px;
+  bottom:0;
+  left:0;
+  right:0;
+  background:var(--gold);
+}
+
+.subject-number {
+  display:block;
+  color:var(--gold);
+  font-family:var(--serif);
+  font-size:28px;
+  margin-bottom:20px;
+}
+
+.subject-card h3 {
+  font-family:var(--serif);
+  font-size:25px;
+  font-weight:500;
+  margin-bottom:8px;
+}
+
+.subject-card p {
+  font-size:10px;
+  color:var(--muted);
+  line-height:1.8;
+}
+
+.subject-detail {
+  margin-top:20px;
+  padding:25px 30px;
+  background:rgba(201,169,110,.055);
+  border:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:20px;
+}
+
+.subject-detail h3 {
+  font-family:var(--serif);
+  color:var(--gold2);
+  font-size:26px;
+}
+
+.subject-detail p {
+  font-size:12px;
+  color:var(--muted);
+  margin-top:5px;
+  max-width:650px;
+}
+
+/* About */
+
+.about-section {
+  background:linear-gradient(120deg,#111212,#0b0c0c);
+  border-top:1px solid rgba(255,255,255,.04);
+  border-bottom:1px solid rgba(255,255,255,.04);
+}
+
+.about-grid {
+  display:grid;
+  grid-template-columns:.8fr 1.2fr;
+  gap:85px;
+  align-items:center;
+}
+
+.about-decoration {
+  min-height:340px;
+  border:1px solid var(--line);
+  display:grid;
+  place-items:center;
+  background:radial-gradient(circle,rgba(201,169,110,.10),transparent 65%);
+  position:relative;
+}
+
+.about-decoration span {
+  font-family:var(--serif);
+  font-size:145px;
+  color:rgba(201,169,110,.65);
+}
+
+.about-decoration:before {
+  content:"";
+  position:absolute;
+  inset:15px;
+  border:1px solid rgba(201,169,110,.13);
+}
+
+.about-copy p {
+  color:var(--muted);
+  font-size:14px;
+  line-height:2;
+  margin-top:23px;
+}
+
+.about-points {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:17px;
+  margin-top:30px;
+}
+
+.about-point {
+  border-left:1px solid var(--gold);
+  padding-left:15px;
+}
+
+.about-point strong {
+  display:block;
+  font-family:var(--serif);
+  font-size:22px;
+  font-weight:500;
+}
+
+.about-point span {
+  color:var(--muted);
+  font-size:10px;
+}
+
+/* Pricing */
+
+.pricing-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:19px;
+  align-items:stretch;
+}
+
+.price-card {
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:34px 27px;
+  position:relative;
+  transition:.35s;
+}
+
+.price-card:hover {
+  transform:translateY(-7px);
+  border-color:rgba(201,169,110,.65);
+}
+
+.price-card.featured {
+  background:linear-gradient(150deg,#252016,#151515 55%);
+  border-color:var(--gold);
+}
+
+.popular-tag {
+  position:absolute;
+  top:-12px;
+  right:20px;
+  padding:5px 12px;
+  background:var(--gold);
+  color:#17120b;
+  font-size:9px;
+  letter-spacing:1.5px;
+  font-weight:700;
+}
+
+.tier-name {
+  font-family:var(--serif);
+  font-size:32px;
+  font-weight:500;
+}
+
+.tier-description {
+  color:var(--muted);
+  font-size:11px;
+  margin-top:5px;
+}
+
+.ratio {
+  display:inline-block;
+  padding:5px 12px;
+  border:1px solid var(--line);
+  color:var(--gold2);
+  font-size:10px;
+  margin:23px 0;
+}
+
+.old-price {
+  color:#817c74;
+  font-size:14px;
+  text-decoration:line-through;
+  display:block;
+}
+
+.new-price {
+  font-family:var(--serif);
+  font-size:47px;
+  color:var(--gold2);
+  line-height:1.2;
+  white-space:nowrap;
+}
+
+.price-unit {
+  color:var(--muted);
+  font-size:11px;
+}
+
+.discount-tag {
+  display:inline-block;
+  margin-top:12px;
+  padding:5px 9px;
+  background:rgba(158,182,154,.1);
+  color:var(--green);
+  font-size:10px;
+}
+
+.price-features {
+  border-top:1px solid var(--line);
+  margin-top:25px;
+  padding-top:21px;
+  list-style:none;
+}
+
+.price-features li {
+  font-size:11px;
+  color:#b8b2a9;
+  margin-bottom:13px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.price-features li svg {
+  color:var(--gold);
+  width:14px;
+  height:14px;
+  flex-shrink:0;
+}
+
+.price-card .btn {
+  width:100%;
+  margin-top:20px;
+}
+
+/* Payment */
+
+.payment-section {
+  background:#101111;
+  border-top:1px solid var(--line);
+}
+
+.payment-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+  margin-top:45px;
+}
+
+.payment-card {
+  background:var(--panel);
+  border:1px solid var(--line);
+  padding:25px 19px;
+  transition:.3s;
+}
+
+.payment-card:hover {
+  border-color:var(--gold);
+  transform:translateY(-4px);
+}
+
+.payment-card .payment-label {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:1.5px;
+  text-transform:uppercase;
+}
+
+.payment-card h3 {
+  font-family:var(--serif);
+  font-size:25px;
+  font-weight:500;
+  margin:13px 0 5px;
+}
+
+.payment-number {
+  color:#c9c1b4;
+  font-size:13px;
+  letter-spacing:.5px;
+  word-break:break-all;
+}
+
+.copy-btn {
+  margin-top:20px;
+  background:transparent;
+  border:1px solid var(--line);
+  color:var(--gold2);
+  padding:9px 12px;
+  width:100%;
+  font-size:10px;
+  transition:.25s;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+}
+
+.copy-btn:hover {background:rgba(201,169,110,.12)}
+
+.copy-btn svg {width:14px;height:14px}
+
+/* FAQ */
+
+.faq-layout {
+  display:grid;
+  grid-template-columns:.75fr 1.25fr;
+  gap:80px;
+}
+
+.faq-list {border-top:1px solid var(--line)}
+
+.faq-item {border-bottom:1px solid var(--line)}
+
+.faq-question {
+  background:none;
+  border:0;
+  color:var(--cream);
+  width:100%;
+  text-align:left;
+  padding:23px 0;
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  align-items:center;
+  font-size:13px;
+}
+
+.faq-question svg {
+  width:17px;
+  height:17px;
+  flex-shrink:0;
+  color:var(--gold);
+  transition:transform .3s;
+}
+
+.faq-item.open .faq-question svg {transform:rotate(45deg)}
+
+.faq-answer {
+  display:grid;
+  grid-template-rows:0fr;
+  transition:grid-template-rows .35s ease;
+}
+
+.faq-answer-inner {overflow:hidden}
+
+.faq-answer p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:2;
+  padding:0 35px 22px 0;
+}
+
+.faq-item.open .faq-answer {grid-template-rows:1fr}
+
+/* Booking CTA */
+
+.booking-banner {
+  padding:75px 30px;
+  text-align:center;
+  border:1px solid var(--line);
+  background:
+    radial-gradient(ellipse at center,rgba(201,169,110,.11),transparent 70%),
+    #111212;
+  position:relative;
+  overflow:hidden;
+}
+
+.booking-banner h2 {
+  font-family:var(--serif);
+  font-size:clamp(40px,6vw,64px);
+  line-height:1.1;
+  margin:18px 0;
+}
+
+.booking-banner p {
+  font-size:13px;
+  color:var(--muted);
+  max-width:500px;
+  margin:0 auto 27px;
+}
+
+/* Footer */
+
+footer {
+  background:#080909;
+  border-top:1px solid var(--line);
+  padding:65px 0 25px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.2fr .8fr .8fr;
+  gap:60px;
+  padding-bottom:48px;
+}
+
+.footer-brand p {
+  color:var(--muted);
+  font-size:12px;
+  max-width:310px;
+  margin-top:20px;
+  line-height:2;
+}
+
+.footer-heading {
+  color:var(--gold);
+  font-size:10px;
+  letter-spacing:2px;
+  text-transform:uppercase;
+  margin-bottom:20px;
+}
+
+.footer-links {
+  display:flex;
+  flex-direction:column;
+  gap:13px;
+}
+
+.footer-links a {
+  color:var(--muted);
+  font-size:12px;
+  transition:.25s;
+  width:fit-content;
+}
+
+.footer-links a:hover {color:var(--gold)}
+
+.social-links {
+  display:flex;
+  gap:12px;
+  margin-top:22px;
+}
+
+.social-links a {
+  width:39px;
+  height:39px;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--line);
+  color:var(--gold);
+  transition:.3s;
+}
+
+.social-links a:hover {
+  background:var(--gold);
+  color:#111;
+  transform:translateY(-3px);
+}
+
+.social-links svg {width:17px;height:17px}
+
+.footer-bottom {
+  padding-top:23px;
+  border-top:1px solid var(--line);
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  color:#77736d;
+  font-size:10px;
+}
+
+/* Modal */
+
+.modal-overlay {
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:rgba(0,0,0,.82);
+  backdrop-filter:blur(10px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  opacity:0;
+  visibility:hidden;
+  transition:.3s;
+}
+
+.modal-overlay.show {
+  opacity:1;
+  visibility:visible;
+}
+
+.modal {
+  width:min(540px,100%);
+  max-height:90vh;
+  overflow-y:auto;
+  background:#131414;
+  border:1px solid rgba(201,169,110,.4);
+  padding:35px;
+  position:relative;
+  transform:translateY(25px);
+  transition:.35s;
+}
+
+.modal-overlay.show .modal {transform:translateY(0)}
+
+.modal-close {
+  position:absolute;
+  top:17px;
+  right:17px;
+  background:none;
+  border:0;
+  color:var(--muted);
+  padding:5px;
+}
+
+.modal-close svg {width:21px;height:21px}
+
+.modal h2 {
+  font-family:var(--serif);
+  font-size:39px;
+  font-weight:500;
+  margin-top:10px;
+}
+
+.modal-intro {
+  color:var(--muted);
+  font-size:12px;
+  margin:8px 0 25px;
+}
+
+.form-group {margin-bottom:17px}
+
+.form-group label {
+  display:block;
+  color:#d6cbbb;
+  font-size:10px;
+  letter-spacing:1px;
+  margin-bottom:8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width:100%;
+  background:#0c0d0d;
+  border:1px solid var(--line);
+  color:var(--cream);
+  padding:13px 14px;
+  outline:none;
+  font-size:12px;
+  border-radius:2px;
+  transition:.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  border-color:var(--gold);
+}
+
+.form-group textarea {
+  min-height:90px;
+  resize:vertical;
+}
+
+.form-group select option {background:#111}
+
+.form-row {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:13px;
+}
+
+.modal-submit {width:100%;margin-top:5px}
+
+.form-hint {
+  color:var(--muted);
+  font-size:10px;
+  text-align:center;
+  margin-top:14px;
+  line-height:1.8;
+}
+
+.success-message {
+  display:none;
+  margin-top:17px;
+  padding:15px;
+  border:1px solid rgba(158,182,154,.4);
+  color:var(--green);
+  font-size:12px;
+  line-height:1.8;
+}
+
+/* Reveal animations */
+
+.reveal {
+  opacity:0;
+  transform:translateY(25px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+.delay-1 {transition-delay:.1s}
+.delay-2 {transition-delay:.2s}
+.delay-3 {transition-delay:.3s}
+
+/* Responsive */
+
+@media(max-width:950px) {
+  .nav-links {gap:17px}
+  .hero-grid {gap:30px}
+  .subject-grid {grid-template-columns:repeat(3,1fr)}
+  .payment-grid {grid-template-columns:repeat(2,1fr)}
+  .about-grid {gap:40px}
+}
+
+@media(max-width:700px) {
+  .container {width:calc(100% - 36px)}
+  .nav {min-height:69px}
+  .menu-btn {display:block}
+  .nav-links {
+    position:absolute;
+    top:69px;
+    left:0;
+    right:0;
+    background:#0e0f10;
+    border-bottom:1px solid var(--line);
+    display:flex;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:0 22px;
+    max-height:0;
+    overflow:hidden;
+    transition:max-height .35s,padding .35s;
+  }
+  .nav-links.open {
+    max-height:350px;
+    padding:15px 22px;
+  }
+  .nav-links a {padding:12px 0;border-bottom:1px solid rgba(255,255,255,.04)}
+  .nav-actions {gap:8px}
+  .nav-actions>.btn {display:none}
+  .hero {padding:80px 0 65px;min-height:auto}
+  .hero-grid {grid-template-columns:1fr;gap:50px}
+  .hero h1 {font-size:75px}
+  .hero-portrait {min-height:400px}
+  .portrait-frame {height:390px;width:min(100%,340px)}
+  section.content-section {padding:80px 0}
+  .section-top {display:block;margin-bottom:35px}
+  .subject-grid {grid-template-columns:repeat(2,1fr)}
+  .subject-card {min-height:170px;padding:20px 15px}
+  .subject-detail {align-items:flex-start;flex-direction:column}
+  .about-grid {grid-template-columns:1fr;gap:35px}
+  .about-decoration {min-height:250px}
+  .pricing-grid {grid-template-columns:1fr;gap:27px}
+  .price-card {padding:30px}
+  .payment-grid {grid-template-columns:1fr 1fr;gap:10px}
+  .payment-card {padding:18px 13px}
+  .faq-layout {grid-template-columns:1fr;gap:35px}
+  .footer-grid {grid-template-columns:1fr 1fr;gap:35px}
+  .footer-brand {grid-column:1/-1}
+  .footer-bottom {flex-direction:column}
+}
+
+@media(max-width:400px) {
+  .logo-text strong {font-size:18px}
+  .logo-mark {width:34px;height:34px}
+  .hero h1 {font-size:63px}
+  .payment-grid {grid-template-columns:1fr}
+  .subject-grid {gap:9px}
+  .subject-card h3 {font-size:22px}
+  .form-row {grid-template-columns:1fr}
+  .modal {padding:26px 20px}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="site">
+
+<!-- Navigation -->
+
+<header>
+  <div class="container nav">
+
+    <a class="logo" href="#home">
+      <div class="logo-mark">N</div>
+      <div class="logo-text">
+        <strong>Noman Siddiky</strong>
+        <span data-i18n="role">Relationship Adviser</span>
+      </div>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" data-i18n="navHome">Home</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#pricing" data-i18n="navPricing">Pricing</a>
+      <a href="#payment" data-i18n="navPayment">Payment</a>
+      <a href="#faq" data-i18n="navFaq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="languageToggle" aria-label="Switch language">EN | বাং</button>
+      <button class="btn" onclick="openBooking()" data-i18n="bookNow">Book a Session</button>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M3 7h18M3 12h18M3 17h18"/>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<!-- Hero -->
+
+<main>
+
+<section class="hero" id="home">
+
+  <div class="festive-lights">
+    <svg viewBox="0 0 1440 40" preserveAspectRatio="none">
+      <path d="M0 2 Q180 35 360 4 T720 4 T1080 4 T1440 4" stroke="#b99b66" stroke-width=".7" fill="none" opacity=".5"/>
+      <g fill="#e4c994">
+        <circle class="light-bulb" cx="90" cy="17" r="2.5"/>
+        <circle class="light-bulb" cx="280" cy="19" r="2"/>
+        <circle class="light-bulb" cx="460" cy="12" r="2.5"/>
+        <circle class="light-bulb" cx="650" cy="15" r="2"/>
+        <circle class="light-bulb" cx="850" cy="12" r="2.5"/>
+        <circle class="light-bulb" cx="1030" cy="18" r="2"/>
+        <circle class="light-bulb" cx="1230" cy="12" r="2.5"/>
+        <circle class="light-bulb" cx="1390" cy="15" r="2"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="container hero-grid">
+
+    <div class="hero-content reveal">
+
+      <div class="eyebrow hero-kicker" data-i18n="heroEyebrow">A space for understanding</div>
+
+      <h1 class="serif">
+        Noman
+        <span>Siddiky.</span>
+      </h1>
+
+      <div class="hero-subtitle" data-i18n="role">Relationship Adviser</div>
+
+      <p class="hero-description" data-i18n="heroDesc">
+        Every relationship has a story. Sometimes, all you need is someone who listens, understands, and helps you find clarity. Your feelings deserve to be heard.
+      </p>
+
+      <div class="hero-buttons">
+        <button class="btn" onclick="openBooking()" data-i18n="heroBook">Book Your Consultation</button>
+        <a href="#services" class="btn btn-outline" data-i18n="explore">Explore Services</a>
+      </div>
+
+      <div class="hero-note" data-i18n="heroNote">
+        Private conversations. Thoughtful guidance. A fresh perspective.
+      </div>
+
+    </div>
+
+    <div class="hero-portrait reveal delay-2">
+
+      <div class="portrait-frame">
+
+        <div class="portrait-placeholder" id="portraitFallback">
+          <div class="monogram">NS</div>
+          <h2>Noman Siddiky</h2>
+          <p>Relationship Adviser</p>
+        </div>
+
+        <img id="profilePhoto" alt="Noman Siddiky — Relationship Adviser">
+
+        <div class="portrait-label" data-i18n="portraitLabel">PERSONAL GUIDANCE</div>
+
+      </div>
+
+      <div class="tree" style="right:-20px;bottom:10px">
+        <svg viewBox="0 0 70 110" fill="none">
+          <path d="M35 4L12 40H25L6 65H27L13 88H57L43 65H64L45 40H58L35 4Z" stroke="#c9a96e" stroke-width="1"/>
+          <path d="M35 88V105" stroke="#c9a96e"/>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Promotional campaign -->
+
+<div class="promo-strip" id="promoStrip">
+  <p>
+    <span data-i18n="promoText">A SPECIAL SEASON OF CARE</span>
+    <strong id="promoCampaign">CHRISTMAS SPECIAL</strong>
+    <span id="promoDiscount"> — 15% OFF ALL SESSIONS</span>
+  </p>
+</div>
+
+<!-- Services -->
+
+<section class="content-section" id="services">
+  <div class="container">
+
+    <div class="section-top reveal">
+      <div>
+        <div class="eyebrow" data-i18n="servicesEyebrow">How I can help</div>
+        <h2 class="section-heading" data-i18n="servicesTitle">Understanding starts<br>with a conversation.</h2>
+      </div>
+      <p class="section-desc" data-i18n="servicesDesc">
+        Select the subject closest to your situation. Every story is different, and every conversation deserves attention.
+      </p>
+    </div>
+
+    <div class="subject-grid">
+
+      <button class="subject-card active reveal" data-subject="RelationShip">
+        <span class="subject-number">01</span>
+        <h3 data-i18n="subject1">RelationShip</h3>
+        <p data-i18n="subjectDesc1">Understanding connections and building healthier relationships.</p>
+      </button>
+
+      <button class="subject-card reveal delay-1" data-subject="Cheat">
+        <span class="subject-number">02</span>
+        <h3 data-i18n="subject2">Cheat</h3>
+        <p data-i18n="subjectDesc2">Navigating difficult questions around cheating and trust.</p>
+      </button>
+
+      <button class="subject-card reveal delay-2" data-subject="Divorce">
+        <span class="subject-number">03</span>
+        <h3 data-i18n="subject3">Divorce</h3>
+        <p data-i18n="subjectDesc3">Finding clarity through separation and life transitions.</p>
+      </button>
+
+      <button class="subject-card reveal delay-1" data-subject="Betrayal">
+        <span class="subject-number">04</span>
+        <h3 data-i18n="subject4">Betrayal</h3>
+        <p data-i18n="subjectDesc4">Processing hurt, rebuilding confidence, and finding direction.</p>
+      </button>
+
+      <button class="subject-card reveal delay-2" data-subject="Ghosting">
+        <span class="subject-number">05</span>
+        <h3 data-i18n="subject5">Ghosting</h3>
+        <p data-i18n="subjectDesc5">Understanding silence, uncertainty, and moving forward.</p>
+      </button>
+
+    </div>
+
+    <div class="subject-detail reveal">
+      <div>
+        <h3 id="selectedSubjectTitle">RelationShip</h3>
+        <p id="selectedSubjectDescription" data-i18n="subjectDesc1">
+          Understanding connections and building healthier relationships.
+        </p>
+      </div>
+      <button class="btn btn-outline" onclick="bookSelectedSubject()" data-i18n="discussSubject">Discuss This Subject</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- About -->
+
+<section class="content-section about-section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-decoration reveal">
+      <span>NS</span>
+    </div>
+
+    <div class="about-copy reveal delay-1">
+
+      <div class="eyebrow" data-i18n="aboutEyebrow">A little about the adviser</div>
+
+      <h2 class="section-heading" data-i18n="aboutTitle">Sometimes, being heard changes everything.</h2>
+
+      <p data-i18n="aboutDesc">
+        Noman Siddiky offers personal relationship advisory sessions for people navigating emotional uncertainty, relationship challenges, and difficult life decisions. The aim is to create a respectful space where you can share your concerns and explore possible next steps without feeling judged.
+      </p>
+
+      <div class="about-points">
+
+        <div class="about-point">
+          <strong data-i18n="point1Title">Private</strong>
+          <span data-i18n="point1Desc">Respectful conversations</span>
+        </div>
+
+        <div class="about-point">
+          <strong data-i18n="point2Title">Personal</strong>
+          <span data-i18n="point2Desc">Individual attention</span>
+        </div>
+
+        <div class="about-point">
+          <strong data-i18n="point3Title">Thoughtful</strong>
+          <span data-i18n="point3Desc">A considered perspective</span>
+        </div>
+
+        <div class="about-point">
+          <strong data-i18n="point4Title">Supportive</strong>
+          <span data-i18n="point4Desc">A judgment-free approach</span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+
+<section class="content-section" id="pricing">
+  <div class="container">
+
+    <div class="center reveal">
+      <div class="eyebrow" data-i18n="pricingEyebrow">Simple and transparent</div>
+      <h2 class="section-heading" data-i18n="pricingTitle">Choose your session.</h2>
+      <p class="section-desc" data-i18n="pricingDesc">
+        Choose the session that suits your needs. All prices are listed in Bangladeshi Taka.
+      </p>
+    </div>
+
+    <div class="pricing-grid" style="margin-top:65px">
+
+      <!-- Basic -->
+
+      <article class="price-card reveal">
+
+        <h3 class="tier-name" data-i18n="basic">Basic</h3>
+        <p class="tier-description" data-i18n="basicDesc">A starting point for clarity.</p>
+
+        <span class="ratio">1:1</span>
+
+        <div class="old-price" data-original="899">৳899</div>
+        <div class="new-price" data-price="899">৳764</div>
+        <div class="price-unit" data-i18n="perSession">Per session</div>
+        <span class="discount-tag promo-discount-tag">15% OFF</span>
+
+        <ul class="price-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature1">One-to-one discussion</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature2">Personal guidance</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature3">Focused conversation</span></li>
+        </ul>
+
+        <button class="btn btn-outline" onclick="openBooking('Basic')" data-i18n="chooseBasic">Choose Basic</button>
+      </article>
+
+      <!-- Standard -->
+
+      <article class="price-card featured reveal delay-1">
+
+        <span class="popular-tag" data-i18n="recommended">RECOMMENDED</span>
+
+        <h3 class="tier-name" data-i18n="standard">Standard</h3>
+        <p class="tier-description" data-i18n="standardDesc">More room for conversation.</p>
+
+        <span class="ratio">1:2</span>
+
+        <div class="old-price" data-original="1599">৳1,599</div>
+        <div class="new-price" data-price="1599">৳1,359</div>
+        <div class="price-unit" data-i18n="perSession">Per session</div>
+        <span class="discount-tag promo-discount-tag">15% OFF</span>
+
+        <ul class="price-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature1">One-to-one discussion</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature4">Extended discussion</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature5">Additional perspective</span></li>
+        </ul>
+
+        <button class="btn" onclick="openBooking('Standard')" data-i18n="chooseStandard">Choose Standard</button>
+      </article>
+
+      <!-- Premium -->
+
+      <article class="price-card reveal delay-2">
+
+        <h3 class="tier-name" data-i18n="premium">Premium</h3>
+        <p class="tier-description" data-i18n="premiumDesc">A more comprehensive conversation.</p>
+
+        <span class="ratio">1:3</span>
+
+        <div class="old-price" data-original="2499">৳2,499</div>
+        <div class="new-price" data-price="2499">৳2,124</div>
+        <div class="price-unit" data-i18n="perSession">Per session</div>
+        <span class="discount-tag promo-discount-tag">15% OFF</span>
+
+        <ul class="price-features">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature1">One-to-one discussion</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature6">Comprehensive discussion</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m5 12 4 4L19 6"/></svg><span data-i18n="feature7">Detailed guidance</span></li>
+        </ul>
+
+        <button class="btn btn-outline" onclick="openBooking('Premium')" data-i18n="choosePremium">Choose Premium</button>
+      </article>
+
+    </div>
+
+    <p class="section-desc center" style="margin:30px auto 0;font-size:10px" data-i18n="pricingNote">
+      Promotional prices are calculated automatically. Final booking confirmation is subject to availability.
+    </p>
+
+  </div>
+</section>
+
+<!-- Payments -->
+
+<section class="content-section payment-section" id="payment">
+  <div class="container">
+
+    <div class="center reveal">
+      <div class="eyebrow" data-i18n="paymentEyebrow">Convenient payments</div>
+      <h2 class="section-heading" data-i18n="paymentTitle">Payment information.</h2>
+      <p class="section-desc" data-i18n="paymentDesc">
+        Use the payment details below when arranging your session. Double-check the details before sending money.
+      </p>
+    </div>
+
+    <div class="payment-grid">
+
+      <div class="payment-card reveal">
+        <div class="payment-label">MOBILE BANKING</div>
+        <h3>Bikash</h3>
+        <div class="payment-number">01357071667</div>
+        <button class="copy-btn" onclick="copyPayment('01357071667',this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="1"/><path d="M16 8V4H4v12h4"/></svg>
+          <span data-i18n="copy">Copy Number</span>
+        </button>
+      </div>
+
+      <div class="payment-card reveal delay-1">
+        <div class="payment-label">MOBILE BANKING</div>
+        <h3>Nigod</h3>
+        <div class="payment-number">01357071667</div>
+        <button class="copy-btn" onclick="copyPayment('01357071667',this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="1"/><path d="M16 8V4H4v12h4"/></svg>
+          <span data-i18n="copy">Copy Number</span>
+        </button>
+      </div>
+
+      <div class="payment-card reveal delay-2">
+        <div class="payment-label">BANKING</div>
+        <h3>Card / Visa / A/C</h3>
+        <div class="payment-number">2304855018001</div>
+        <button class="copy-btn" onclick="copyPayment('2304855018001',this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="1"/><path d="M16 8V4H4v12h4"/></svg>
+          <span data-i18n="copy">Copy Number</span>
+        </button>
+      </div>
+
+      <div class="payment-card reveal delay-3">
+        <div class="payment-label">ACCOUNT HOLDER</div>
+        <h3>A/C Name</h3>
+        <div class="payment-number">noman siddiky</div>
+        <button class="copy-btn" onclick="copyPayment('noman siddiky',this)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="13" height="13" rx="1"/><path d="M16 8V4H4v12h4"/></svg>
+          <span data-i18n="copy">Copy Name</span>
+        </button>
+      </div>
+
+    </div>
+
+    <p class="section-desc center" style="margin:27px auto 0;font-size:11px" data-i18n="paymentWarning">
+      Please confirm the correct payment method and account details before making a transaction.
+    </p>
+
+  </div>
+</section>
+
+<!-- FAQ -->
+
+<section class="content-section" id="faq">
+  <div class="container faq-layout">
+
+    <div class="reveal">
+      <div class="eyebrow" data-i18n="faqEyebrow">Need to know</div>
+      <h2 class="section-heading" data-i18n="faqTitle">Frequently asked questions.</h2>
+      <p class="section-desc" data-i18n="faqDesc">
+        A few helpful answers before starting your session.
+      </p>
+
+      <button class="btn btn-outline" style="margin-top:27px" onclick="openBooking()" data-i18n="askQuestion">Ask a Question</button>
+    </div>
+
+    <div class="faq-list reveal delay-1">
+
+      <div class="faq-item open">
+        <button class="faq-question" aria-expanded="true">
+          <span data-i18n="faqQ1">What happens during a relationship advisory session?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p data-i18n="faqA1">You can explain your situation, share your concerns, and discuss possible ways forward. The session is intended to provide a supportive space for reflection and guidance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span data-i18n="faqQ2">Can I discuss personal and sensitive matters?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p data-i18n="faqA2">Yes. You are welcome to discuss personal concerns. Please share only information you are comfortable disclosing, and ask about privacy arrangements before your session.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span data-i18n="faqQ3">How do I book a session?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p data-i18n="faqA3">Select a pricing tier, complete the booking request form, and copy your request to contact Noman Siddiky through his social channels. Your booking is not confirmed until you receive a response.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span data-i18n="faqQ4">Can I choose my relationship topic?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p data-i18n="faqA4">Absolutely. You can choose Relationship, Cheat, Divorce, Betrayal, or Ghosting when submitting your booking request.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span data-i18n="faqQ5">Is payment required before confirmation?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p data-i18n="faqA5">Please submit your request first and confirm availability, the final price, and payment instructions before transferring any money.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          <span data-i18n="faqQ6">Does relationship advice replace professional therapy?</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12h14"/></svg>
+        </button>
+        <div class="faq-answer">
+          <div class="faq-answer-inner">
+            <p data-i18n="faqA6">No. Relationship advisory sessions are not a substitute for licensed mental health care, medical advice, or legal advice. Please consult an appropriate professional when needed.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Final CTA -->
+
+<section class="content-section" style="padding-top:0">
+  <div class="container">
+    <div class="booking-banner reveal">
+
+      <div class="eyebrow" data-i18n="bannerEyebrow">Your story matters</div>
+
+      <h2 data-i18n="bannerTitle">Every new chapter<br>begins with clarity.</h2>
+
+      <p data-i18n="bannerDesc">Take the first step towards understanding your situation. Start with a conversation.</p>
+
+      <button class="btn" onclick="openBooking()" data-i18n="bannerButton">Start Your Booking</button>
+
+      <div class="tree" style="left:15px;bottom:-12px">
+        <svg viewBox="0 0 70 110" fill="none">
+          <path d="M35 4L12 40H25L6 65H27L13 88H57L43 65H64L45 40H58L35 4Z" stroke="#c9a96e" stroke-width="1"/>
+          <path d="M35 88V105" stroke="#c9a96e"/>
+        </svg>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a class="logo" href="#home">
+          <div class="logo-mark">N</div>
+          <div class="logo-text">
+            <strong>Noman Siddiky</strong>
+            <span data-i18n="role">Relationship Adviser</span>
+          </div>
+        </a>
+
+        <p data-i18n="footerDesc">
+          A place for meaningful conversations, thoughtful perspectives, and personal relationship guidance.
+        </p>
+
+        <div class="social-links">
+
+          <a href="https://www.instagram.com/noman_siddiky?fqnt=bzY4Yzg3YnhqZjVu&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+            </svg>
+          </a>
+
+          <a href="https://www.facebook.com/people/NomanSiddiky/100075831326703/?mibextid=wwXIfr&rdid=TaBEaaVgj34yhtfX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1WbMDs2wbb%2F" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.5 1.6-1.5h1.7V3.7c-.3 0-1.4-.1-2.7-.1-2.7 0-4.5 1.6-4.5 4.6v1.7h-3V13h3v8h3.9Z"/>
+            </svg>
+          </a>
+
+          <a href="https://www.tiktok.com/@noman_siddiky" target="_blank" rel="noopener noreferrer" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7">
+              <path d="M14 3v12.1a4.1 4.1 0 1 1-4-4.1"/>
+              <path d="M14 3c.4 3.1 2.2 5.1 5 5.5"/>
+            </svg>
+          </a>
+
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-heading" data-i18n="quickLinks">Quick Links</h3>
+        <div class="footer-links">
+          <a href="#home" data-i18n="navHome">Home</a>
+          <a href="#services" data-i18n="navServices">Services</a>
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#pricing" data-i18n="navPricing">Pricing</a>
+          <a href="#faq" data-i18n="navFaq">FAQ</a>
+        </div>
+      </div>
+
+      <div>
+        <h3 class="footer-heading" data-i18n="footerContact">Get in Touch</h3>
+        <div class="footer-links">
+          <a href="https://www.instagram.com/noman_siddiky?fqnt=bzY4Yzg3YnhqZjVu&utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://www.facebook.com/people/NomanSiddiky/100075831326703/?mibextid=wwXIfr&rdid=TaBEaaVgj34yhtfX&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1WbMDs2wbb%2F" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://www.tiktok.com/@noman_siddiky" target="_blank" rel="noopener noreferrer">TikTok</a>
+          <a href="#payment" data-i18n="navPayment">Payment Information</a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Noman Siddiky. <span data-i18n="copyright">All rights reserved.</span></span>
+      <span data-i18n="footerTagline">Relationship Adviser · Personal Guidance</span>
+    </div>
+
+  </div>
+</footer>
+
+</div>
+
+<!-- Booking Modal -->
+
+<div class="modal-overlay" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+
+  <div class="modal">
+
+    <button class="modal-close" onclick="closeBooking()" aria-label="Close booking modal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="m6 6 12 12M18 6 6 18"/>
+      </svg>
+    </button>
+
+    <div class="eyebrow" data-i18n="modalEyebrow">Begin your conversation</div>
+
+    <h2 id="modalTitle" data-i18n="modalTitle">Book a Session.</h2>
+
+    <p class="modal-intro" data-i18n="modalIntro">
+      Complete the details below to prepare your personal booking request.
+    </p>
+
+    <form id="bookingForm">
+
+      <div class="form-group">
+        <label for="clientName" data-i18n="nameLabel">YOUR NAME</label>
+        <input id="clientName" type="text" required maxlength="80" placeholder="Enter your full name">
+      </div>
+
+      <div class="form-group">
+        <label for="clientContact" data-i18n="contactLabel">PHONE / SOCIAL CONTACT</label>
+        <input id="clientContact" type="text" required maxlength="100" placeholder="How can Noman contact you?">
+      </div>
+
+      <div class="form-row">
+
+        <div class="form-group">
+          <label for="clientTier" data-i18n="tierLabel">SESSION TIER</label>
+          <select id="clientTier" required>
+            <option value="Basic">Basic</option>
+            <option value="Standard">Standard</option>
+            <option value="Premium">Premium</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="clientSubject" data-i18n="subjectLabel">SUBJECT</label>
+          <select id="clientSubject" required>
+            <option value="RelationShip">RelationShip</option>
+            <option value="Cheat">Cheat</option>
+            <option value="Divorce">Divorce</option>
+            <option value="Betrayal">Betrayal</option>
+            <option value="Ghosting">Ghosting</option>
+          </select>
+        </div>
+
+      </div>
+
+      <div class="form-group">
+        <label for="clientDate" data-i18n="dateLabel">PREFERRED DATE</label>
+        <input id="clientDate" type="date">
+      </div>
+
+      <div class="form-group">
+        <label for="clientMessage" data-i18n="messageLabel">YOUR MESSAGE</label>
+        <textarea id="clientMessage" maxlength="1000" placeholder="Briefly describe what you would like to discuss..."></textarea>
+      </div>
+
+      <button class="btn modal-submit" type="submit" data-i18n="prepareBooking">Prepare Booking Request</button>
+
+      <p class="form-hint" data-i18n="modalHint">
+        Your information stays in this browser until you choose to copy the request. Nothing is automatically submitted to a server.
+      </p>
+
+      <div class="success-message" id="bookingSuccess" role="status">
+        <strong data-i18n="successTitle">Your booking request is ready.</strong>
+        <p data-i18n="successDesc">Copy the prepared request and send it through one of Noman's social channels to arrange your session.</p>
+        <button type="button" class="btn" style="margin-top:13px;width:100%" onclick="copyBookingRequest()" data-i18n="copyRequest">Copy Booking Request</button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+<script>
+
+/* =========================================================
+   PROMO CONFIGURATION
+   Change these three settings to manage your campaign.
+   ========================================================= */
+
+const PROMO_CONFIG = {
+  campaignName: "Christmas Special",
+  discountPercent: 15,
+  active: true
+};
+
+/* =========================================================
+   PROFILE CONFIGURATION
+   Default image: noman.jpg
+   Alternatively set data-profile-img on the body element.
+   Example: <body data-profile-img="images/noman.jpg">
+   ========================================================= */
+
+const profileImage =
+  document.body.dataset.profileImg || "noman.jpg";
+
+const profilePhoto = document.getElementById("profilePhoto");
+const portraitFallback = document.getElementById("portraitFallback");
+
+profilePhoto.onload = function() {
+  this.style.display = "block";
+  portraitFallback.style.display = "none";
+};
+
+profilePhoto.onerror = function() {
+  this.style.display = "none";
+  portraitFallback.style.display = "block";
+};
+
+profilePhoto.src = profileImage;
+
+
+/* =========================================================
+   TRANSLATIONS
+   ========================================================= */
+
+const translations = {
+
+en: {
+
+role:"Relationship Adviser",
+navHome:"Home",
+navServices:"Services",
+navPricing:"Pricing",
+navPayment:"Payment",
+navFaq:"FAQ",
+navAbout:"About",
+bookNow:"Book a Session",
+
+heroEyebrow:"A space for understanding",
+heroDesc:"Every relationship has a story. Sometimes, all you need is someone who listens, understands, and helps you find clarity. Your feelings deserve to be heard.",
+heroBook:"Book Your Consultation",
+explore:"Explore Services",
+heroNote:"Private conversations. Thoughtful guidance. A fresh perspective.",
+portraitLabel:"PERSONAL GUIDANCE",
+
+promoText:"A SPECIAL SEASON OF CARE",
+
+servicesEyebrow:"How I can help",
+servicesTitle:"Understanding starts<br>with a conversation.",
+servicesDesc:"Select the subject closest to your situation. Every story is different, and every conversation deserves attention.",
+
+subject1:"RelationShip",
+subject2:"Cheat",
+subject3:"Divorce",
+subject4:"Betrayal",
+subject5:"Ghosting",
+
+subjectDesc1:"Understanding connections and building healthier relationships.",
+subjectDesc2:"Navigating difficult questions around cheating and trust.",
+subjectDesc3:"Finding clarity through separation and life transitions.",
+subjectDesc4:"Processing hurt, rebuilding confidence, and finding direction.",
+subjectDesc5:"Understanding silence, uncertainty, and moving forward.",
+
+discussSubject:"Discuss This Subject",
+
+aboutEyebrow:"A little about the adviser",
+aboutTitle:"Sometimes, being heard changes everything.",
+aboutDesc:"Noman Siddiky offers personal relationship advisory sessions for people navigating emotional uncertainty, relationship challenges, and difficult life decisions. The aim is to create a respectful space where you can share your concerns and explore possible next steps without feeling judged.",
+
+point1Title:"Private",
+point1Desc:"Respectful conversations",
+point2Title:"Personal",
+point2Desc:"Individual attention",
+point3Title:"Thoughtful",
+point3Desc:"A considered perspective",
+point4Title:"Supportive",
+point4Desc:"A judgment-free approach",
+
+pricingEyebrow:"Simple and transparent",
+pricingTitle:"Choose your session.",
+pricingDesc:"Choose the session that suits your needs. All prices are listed in Bangladeshi Taka.",
+
+basic:"Basic",
+standard:"Standard",
+premium:"Premium",
+
+basicDesc:"A starting point for clarity.",
+standardDesc:"More room for conversation.",
+premiumDesc:"A more comprehensive conversation.",
+
+perSession:"Per session",
+recommended:"RECOMMENDED",
+
+feature1:"One-to-one discussion",
+feature2:"Personal guidance",
+feature3:"Focused conversation",
+feature4:"Extended discussion",
+feature5:"Additional perspective",
+feature6:"Comprehensive discussion",
+feature7:"Detailed guidance",
+
+chooseBasic:"Choose Basic",
+chooseStandard:"Choose Standard",
+choosePremium:"Choose Premium",
+
+pricingNote:"Promotional prices are calculated automatically. Final booking confirmation is subject to availability.",
+
+paymentEyebrow:"Convenient payments",
+paymentTitle:"Payment information.",
+paymentDesc:"Use the payment details below when arranging your session. Double-check the details before sending money.",
+copy:"Copy Details",
+copied:"Copied!",
+copyFailed:"Copy unavailable",
+paymentWarning:"Please confirm the correct payment method and account details before making a transaction.",
+
+faqEyebrow:"Need to know",
+faqTitle:"Frequently asked questions.",
+faqDesc:"A few helpful answers before starting your session.",
+askQuestion:"Ask a Question",
+
+faqQ1:"What happens during a relationship advisory session?",
+faqA1:"You can explain your situation, share your concerns, and discuss possible ways forward. The session is intended to provide a supportive space for reflection and guidance.",
+
+faqQ2:"Can I discuss personal and sensitive matters?",
+faqA2:"Yes. You are welcome to discuss personal concerns. Please share only information you are comfortable disclosing, and ask about privacy arrangements before your session.",
+
+faqQ3:"How do I book a session?",
+faqA3:"Select a pricing tier, complete the booking request form, and copy your request to contact Noman Siddiky through his social channels. Your booking is not confirmed until you receive a response.",
+
+faqQ4:"Can I choose my relationship topic?",
+faqA4:"Absolutely. You can choose Relationship, Cheat, Divorce, Betrayal, or Ghosting when submitting your booking request.",
+
+faqQ5:"Is payment required before confirmation?",
+faqA5:"Please submit your request first and confirm availability, the final price, and payment instructions before transferring any money.",
+
+faqQ6:"Does relationship advice replace professional therapy?",
+faqA6:"No. Relationship advisory sessions are not a substitute for licensed mental health care, medical advice, or legal advice. Please consult an appropriate professional when needed.",
+
+bannerEyebrow:"Your story matters",
+bannerTitle:"Every new chapter<br>begins with clarity.",
+bannerDesc:"Take the first step towards understanding your situation. Start with a conversation.",
+bannerButton:"Start Your Booking",
+
+footerDesc:"A place for meaningful conversations, thoughtful perspectives, and personal relationship guidance.",
+quickLinks:"Quick Links",
+footerContact:"Get in Touch",
+copyright:"All rights reserved.",
+footerTagline:"Relationship Adviser · Personal Guidance",
+
+modalEyebrow:"Begin your conversation",
+modalTitle:"Book a Session.",
+modalIntro:"Complete the details below to prepare your personal booking request.",
+nameLabel:"YOUR NAME",
+contactLabel:"PHONE / SOCIAL CONTACT",
+tierLabel:"SESSION TIER",
+subjectLabel:"SUBJECT",
+dateLabel:"PREFERRED DATE",
+messageLabel:"YOUR MESSAGE",
+prepareBooking:"Prepare Booking Request",
+modalHint:"Your information stays in this browser until you choose to copy the request. Nothing is automatically submitted to a server.",
+successTitle:"Your booking request is ready.",
+successDesc:"Copy the prepared request and send it through one of Noman's social channels to arrange your session.",
+copyRequest:"Copy Booking Request",
+
+namePlaceholder:"Enter your full name",
+contactPlaceholder:"How can Noman contact you?",
+messagePlaceholder:"Briefly describe what you would like to discuss...",
+
+selectSubject:"Select a subject",
+selectTier:"Select a tier",
+
+requestHeading:"SESSION BOOKING REQUEST",
+requestName:"Name",
+requestContact:"Contact",
+requestTier:"Session",
+requestSubject:"Subject",
+requestDate:"Preferred date",
+requestMessage:"Message",
+requestPrice:"Price",
+requestPromo:"Campaign",
+requestFooter:"Please confirm availability and payment details.",
+
+},
+
+bn: {
+
+role:"রিলেশনশিপ অ্যাডভাইজার",
+navHome:"হোম",
+navServices:"সার্ভিস",
+navPricing:"মূল্য তালিকা",
+navPayment:"পেমেন্ট",
+navFaq:"প্রশ্নোত্তর",
+navAbout:"পরিচিতি",
+bookNow:"সেশন বুক করুন",
+
+heroEyebrow:"বোঝাপড়ার একটি জায়গা",
+heroDesc:"প্রতিটি সম্পর্কের পেছনে একটি গল্প থাকে। কখনো কখনো আপনার প্রয়োজন এমন একজন মানুষ, যিনি আপনার কথা শুনবেন, বুঝবেন এবং সঠিক দিক খুঁজে পেতে সাহায্য করবেন। আপনার অনুভূতিরও গুরুত্ব আছে।",
+heroBook:"পরামর্শের জন্য বুক করুন",
+explore:"সার্ভিস দেখুন",
+heroNote:"ব্যক্তিগত আলোচনা। আন্তরিক পরামর্শ। নতুন দৃষ্টিভঙ্গি।",
+portraitLabel:"ব্যক্তিগত পরামর্শ",
+
+promoText:"বিশেষ সময়ের বিশেষ অফার",
+
+servicesEyebrow:"যেভাবে সাহায্য করতে পারি",
+servicesTitle:"বোঝাপড়ার শুরু<br>একটি কথোপকথন থেকে।",
+servicesDesc:"আপনার পরিস্থিতির সঙ্গে মেলে এমন বিষয়টি নির্বাচন করুন। প্রতিটি গল্প আলাদা, প্রতিটি কথোপকথনই গুরুত্বপূর্ণ।",
+
+subject1:"রিলেশনশিপ",
+subject2:"প্রতারণা",
+subject3:"ডিভোর্স",
+subject4:"বিশ্বাসভঙ্গ",
+subject5:"ঘোস্টিং",
+
+subjectDesc1:"সম্পর্ক বোঝা এবং আরও সুন্দর সম্পর্ক গড়ে তোলা।",
+subjectDesc2:"প্রতারণা ও বিশ্বাস নিয়ে কঠিন পরিস্থিতি সামলানো।",
+subjectDesc3:"বিচ্ছেদ ও জীবনের পরিবর্তনের সময় সঠিক দিক খুঁজে পাওয়া।",
+subjectDesc4:"কষ্ট কাটিয়ে আত্মবিশ্বাস ও সঠিক পথ খুঁজে নেওয়া।",
+subjectDesc5:"নীরবতা, অনিশ্চয়তা ও সামনে এগিয়ে যাওয়া বোঝা।",
+
+discussSubject:"এই বিষয় নিয়ে আলোচনা করুন",
+
+aboutEyebrow:"অ্যাডভাইজার সম্পর্কে",
+aboutTitle:"কখনো কখনো কারো কথা শোনাই সবকিছু বদলে দেয়।",
+aboutDesc:"নোমান সিদ্দিকী সম্পর্কের জটিলতা, মানসিক অনিশ্চয়তা এবং জীবনের কঠিন সিদ্ধান্ত নিয়ে ব্যক্তিগত পরামর্শ প্রদান করেন। এখানে আপনি বিচারহীন পরিবেশে নিজের কথা বলতে এবং সম্ভাব্য পরবর্তী পদক্ষেপ নিয়ে আলোচনা করতে পারবেন।",
+
+point1Title:"ব্যক্তিগত",
+point1Desc:"সম্মানজনক আলোচনা",
+point2Title:"বিশেষ মনোযোগ",
+point2Desc:"ব্যক্তিগত গুরুত্ব",
+point3Title:"বিবেচনাপূর্ণ",
+point3Desc:"ভেবেচিন্তে পরামর্শ",
+point4Title:"সহায়ক",
+point4Desc:"বিচারহীন পরিবেশ",
+
+pricingEyebrow:"সহজ ও স্বচ্ছ মূল্য",
+pricingTitle:"আপনার সেশন বেছে নিন।",
+pricingDesc:"আপনার প্রয়োজন অনুযায়ী সেশন নির্বাচন করুন। সকল মূল্য বাংলাদেশি টাকায়।",
+
+basic:"বেসিক",
+standard:"স্ট্যান্ডার্ড",
+premium:"প্রিমিয়াম",
+
+basicDesc:"শুরু করার জন্য একটি সহজ সেশন।",
+standardDesc:"আরও বিস্তারিত আলোচনার সুযোগ।",
+premiumDesc:"আরও বিস্তৃত আলোচনা।",
+
+perSession:"প্রতি সেশন",
+recommended:"জনপ্রিয়",
+
+feature1:"একান্ত ব্যক্তিগত আলোচনা",
+feature2:"ব্যক্তিগত পরামর্শ",
+feature3:"নির্দিষ্ট বিষয় নিয়ে আলোচনা",
+feature4:"বিস্তারিত আলোচনা",
+feature5:"অতিরিক্ত দৃষ্টিভঙ্গি",
+feature6:"বিস্তৃত আলোচনা",
+feature7:"বিস্তারিত দিকনির্দেশনা",
+
+chooseBasic:"বেসিক নির্বাচন করুন",
+chooseStandard:"স্ট্যান্ডার্ড নির্বাচন করুন",
+choosePremium:"প্রিমিয়াম নির্বাচন করুন",
+
+pricingNote:"অফারের মূল্য স্বয়ংক্রিয়ভাবে হিসাব করা হয়। বুকিং নিশ্চিতকরণ সাপেক্ষে।",
+
+paymentEyebrow:"সহজ পেমেন্ট ব্যবস্থা",
+paymentTitle:"পেমেন্ট তথ্য।",
+paymentDesc:"সেশন বুক করার সময় নিচের পেমেন্ট তথ্য ব্যবহার করুন। টাকা পাঠানোর আগে তথ্য যাচাই করুন।",
+copy:"কপি করুন",
+copied:"কপি হয়েছে!",
+copyFailed:"কপি করা যায়নি",
+paymentWarning:"লেনদেনের আগে সঠিক পেমেন্ট পদ্ধতি ও অ্যাকাউন্টের তথ্য নিশ্চিত করুন।",
+
+faqEyebrow:"জেনে নিন",
+faqTitle:"সাধারণ কিছু প্রশ্ন।",
+faqDesc:"আপনার সেশন শুরু করার আগে কিছু গুরুত্বপূর্ণ উত্তর।",
+askQuestion:"প্রশ্ন করুন",
+
+faqQ1:"রিলেশনশিপ অ্যাডভাইজরি সেশনে কী হয়?",
+faqA1:"আপনি আপনার পরিস্থিতি ব্যাখ্যা করতে পারবেন, উদ্বেগের কথা বলতে পারবেন এবং সম্ভাব্য সমাধান নিয়ে আলোচনা করতে পারবেন। এটি চিন্তাভাবনা ও পরামর্শের জন্য একটি সহায়ক পরিবেশ তৈরি করার উদ্দেশ্যে।",
+
+faqQ2:"ব্যক্তিগত ও সংবেদনশীল বিষয় নিয়ে কথা বলা যাবে?",
+faqA2:"অবশ্যই। আপনি আপনার ব্যক্তিগত বিষয় নিয়ে আলোচনা করতে পারেন। তবে শুধু সেই তথ্যই শেয়ার করুন, যা জানাতে আপনি স্বাচ্ছন্দ্যবোধ করেন। সেশনের আগে গোপনীয়তার ব্যবস্থা সম্পর্কে জেনে নিন।",
+
+faqQ3:"কীভাবে সেশন বুক করব?",
+faqA3:"একটি প্যাকেজ নির্বাচন করুন, বুকিং ফর্ম পূরণ করুন এবং অনুরোধটি কপি করে নোমান সিদ্দিকীর সোশ্যাল মিডিয়ায় পাঠান। উত্তর না পাওয়া পর্যন্ত বুকিং নিশ্চিত হয়েছে বলে ধরে নেবেন না।",
+
+faqQ4:"আমি কি নিজের সম্পর্কের বিষয় নির্বাচন করতে পারব?",
+faqA4:"অবশ্যই। বুকিং ফর্মে রিলেশনশিপ, প্রতারণা, ডিভোর্স, বিশ্বাসভঙ্গ অথবা ঘোস্টিং নির্বাচন করতে পারবেন।",
+
+faqQ5:"বুকিং নিশ্চিত হওয়ার আগে পেমেন্ট করতে হবে?",
+faqA5:"প্রথমে বুকিং অনুরোধ পাঠান। টাকা পাঠানোর আগে সেশনের সময়, চূড়ান্ত মূল্য এবং পেমেন্টের নির্দেশনা নিশ্চিত করুন।",
+
+faqQ6:"রিলেশনশিপ পরামর্শ কি প্রফেশনাল থেরাপির বিকল্প?",
+faqA6:"না। এই পরামর্শ সেবা লাইসেন্সপ্রাপ্ত মানসিক স্বাস্থ্যসেবা, চিকিৎসা বা আইনি পরামর্শের বিকল্প নয়। প্রয়োজন হলে সংশ্লিষ্ট বিশেষজ্ঞের সাহায্য নিন।",
+
+bannerEyebrow:"আপনার গল্প গুরুত্বপূর্ণ",
+bannerTitle:"প্রতিটি নতুন অধ্যায়ের<br>শুরু হোক স্বচ্ছতা দিয়ে।",
+bannerDesc:"নিজের পরিস্থিতি বোঝার জন্য প্রথম পদক্ষেপ নিন। শুরু করুন একটি কথোপকথন দিয়ে।",
+bannerButton:"বুকিং শুরু করুন",
+
+footerDesc:"অর্থপূর্ণ আলোচনা, নতুন দৃষ্টিভঙ্গি এবং ব্যক্তিগত সম্পর্ক বিষয়ক পরামর্শের একটি জায়গা।",
+quickLinks:"গুরুত্বপূর্ণ লিংক",
+footerContact:"যোগাযোগ করুন",
+copyright:"সর্বস্বত্ব সংরক্ষিত।",
+footerTagline:"রিলেশনশিপ অ্যাডভাইজার · ব্যক্তিগত পরামর্শ",
+
+modalEyebrow:"আলোচনা শুরু করুন",
+modalTitle:"সেশন বুক করুন।",
+modalIntro:"আপনার বুকিং অনুরোধ প্রস্তুত করতে নিচের তথ্য পূরণ করুন।",
+nameLabel:"আপনার নাম",
+contactLabel:"ফোন / সোশ্যাল যোগাযোগ",
+tierLabel:"সেশনের প্যাকেজ",
+subjectLabel:"আলোচনার বিষয়",
+dateLabel:"পছন্দের তারিখ",
+messageLabel:"আপনার বার্তা",
+prepareBooking:"বুকিং অনুরোধ তৈরি করুন",
+modalHint:"আপনি কপি না করা পর্যন্ত তথ্য এই ব্রাউজারেই থাকবে। কোনো তথ্য স্বয়ংক্রিয়ভাবে সার্ভারে পাঠানো হবে না।",
+successTitle:"আপনার বুকিং অনুরোধ প্রস্তুত।",
+successDesc:"অনুরোধটি কপি করে নোমানের সোশ্যাল মিডিয়ায় পাঠিয়ে সেশন নির্ধারণ করুন।",
+copyRequest:"বুকিং অনুরোধ কপি করুন",
+
+namePlaceholder:"আপনার সম্পূর্ণ নাম লিখুন",
+contactPlaceholder:"কীভাবে নোমান আপনার সঙ্গে যোগাযোগ করবেন?",
+messagePlaceholder:"আপনি কী বিষয়ে আলোচনা করতে চান, সংক্ষেপে লিখুন...",
+
+selectSubject:"বিষয় নির্বাচন করুন",
+selectTier:"প্যাকেজ নির্বাচন করুন",
+
+requestHeading:"সেশন বুকিং অনুরোধ",
+requestName:"নাম",
+requestContact:"যোগাযোগ",
+requestTier:"প্যাকেজ",
+requestSubject:"বিষয়",
+requestDate:"পছন্দের তারিখ",
+requestMessage:"বার্তা",
+requestPrice:"মূল্য",
+requestPromo:"অফার",
+requestFooter:"অনুগ্রহ করে সময় ও পেমেন্টের তথ্য নিশ্চিত করুন।"
+
+}
+
+};
+
+
+/* =========================================================
+   LANGUAGE ENGINE
+   ========================================================= */
+
+let currentLanguage = "en";
+
+function toBanglaNumber(value) {
+  return String(value).replace(/[0-9]/g, digit => "০১২৩৪৫৬৭৮৯"[digit]);
+}
+
+function formatNumber(value) {
+  return currentLanguage === "bn"
+    ? toBanglaNumber(value)
+    : String(value);
+}
+
+function translate(key) {
+  return translations[currentLanguage][key] || translations.en[key] || key;
+}
+
+function updateLanguage() {
+
+  document.documentElement.lang =
+    currentLanguage === "bn" ? "bn" : "en";
+
+  document.body.classList.toggle(
+    "bn",
+    currentLanguage === "bn"
+  );
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+
+    const key = element.dataset.i18n;
+    const translated = translate(key);
+
+    if (translated !== undefined) {
+      element.innerHTML = translated;
+    }
+
+  });
+
+  document.querySelectorAll("[data-placeholder]").forEach(element => {
+    element.placeholder = translate(element.dataset.placeholder);
+  });
+
+  document.getElementById("languageToggle").textContent =
+    currentLanguage === "en" ? "EN | বাং" : "বাং | EN";
+
+  document.getElementById("promoCampaign").textContent =
+    PROMO_CONFIG.campaignName.toUpperCase();
+
+  document.getElementById("promoDiscount").textContent =
+    PROMO_CONFIG.active
+      ? " — " + formatNumber(PROMO_CONFIG.discountPercent) + "% " +
+        (currentLanguage === "bn" ? "ছাড়" : "OFF ALL SESSIONS")
+      : "";
+
+  updatePricing();
+
+  updateSubjectDetail();
+
+  updateBookingOptions();
+
+  updateFaqAccessibility();
+
+}
+
+document.getElementById("languageToggle").addEventListener("click", () => {
+
+  currentLanguage = currentLanguage === "en" ? "bn" : "en";
+
+  updateLanguage();
+
+});
+
+
+/* =========================================================
+   PRICING ENGINE
+   ========================================================= */
+
+const tiers = {
+  Basic:899,
+  Standard:1599,
+  Premium:2499
+};
+
+function discountedPrice(price) {
+
+  if (!PROMO_CONFIG.active) return price;
+
+  return Math.round(
+    price * (1 - PROMO_CONFIG.discountPercent / 100)
+  );
+
+}
+
+function money(price) {
+
+  return "৳" + Number(price).toLocaleString("en-IN");
+
+}
+
+function displayMoney(price) {
+
+  let formatted = money(price);
+
+  if (currentLanguage === "bn") {
+    formatted = toBanglaNumber(formatted);
+  }
+
+  return formatted;
+
+}
+
+function updatePricing() {
+
+  document.querySelectorAll("[data-original]").forEach(element => {
+
+    const original = Number(element.dataset.original);
+
+    element.textContent = displayMoney(original);
+
+  });
+
+  document.querySelectorAll("[data-price]").forEach(element => {
+
+    const original = Number(element.dataset.price);
+
+    element.textContent = displayMoney(
+      discountedPrice(original)
+    );
+
+  });
+
+  document.querySelectorAll(".promo-discount-tag").forEach(element => {
+
+    element.style.display = PROMO_CONFIG.active ? "inline-block" : "none";
+
+    element.textContent = PROMO_CONFIG.active
+      ? formatNumber(PROMO_CONFIG.discountPercent) +
+        (currentLanguage === "bn" ? "% ছাড়" : "% OFF")
+      : "";
+
+  });
+
+  document.getElementById("promoStrip").style.display =
+    PROMO_CONFIG.active ? "block" : "none";
+
+}
+
+
+/* =========================================================
+   SUBJECT SELECTOR
+   ========================================================= */
+
+let selectedSubject = "RelationShip";
+
+const subjectCards = document.querySelectorAll(".subject-card");
+
+const subjectKeys = {
+  RelationShip:"subject1",
+  Cheat:"subject2",
+  Divorce:"subject3",
+  Betrayal:"subject4",
+  Ghosting:"subject5"
+};
+
+const subjectDescriptionKeys = {
+  RelationShip:"subjectDesc1",
+  Cheat:"subjectDesc2",
+  Divorce:"subjectDesc3",
+  Betrayal:"subjectDesc4",
+  Ghosting:"subjectDesc5"
+};
+
+function updateSubjectDetail() {
+
+  document.getElementById("selectedSubjectTitle").textContent =
+    translate(subjectKeys[selectedSubject]);
+
+  document.getElementById("selectedSubjectDescription").textContent =
+    translate(subjectDescriptionKeys[selectedSubject]);
+
+}
+
+subjectCards.forEach(card => {
+
+  card.addEventListener("click", () => {
+
+    subjectCards.forEach(item => item.classList.remove("active"));
+
+    card.classList.add("active");
+
+    selectedSubject = card.dataset.subject;
+
+    updateSubjectDetail();
+
+  });
+
+});
+
+function bookSelectedSubject() {
+
+  openBooking();
+
+  document.getElementById("clientSubject").value = selectedSubject;
+
+}
+
+
+/* =========================================================
+   BOOKING MODAL
+   ========================================================= */
+
+const modal = document.getElementById("bookingModal");
+
+const bookingForm = document.getElementById("bookingForm");
+
+let preparedBooking = "";
+
+function openBooking(tier = null) {
+
+  modal.classList.add("show");
+
+  document.body.style.overflow = "hidden";
+
+  if (tier && tiers[tier]) {
+    document.getElementById("clientTier").value = tier;
+  }
+
+  document.getElementById("clientSubject").value = selectedSubject;
+
+  document.getElementById("bookingSuccess").style.display = "none";
+
+  preparedBooking = "";
+
+}
+
+function closeBooking() {
+
+  modal.classList.remove("show");
+
+  document.body.style.overflow = "";
+
+}
+
+modal.addEventListener("click", event => {
+
+  if (event.target === modal) closeBooking();
+
+});
+
+document.addEventListener("keydown", event => {
+
+  if (event.key === "Escape") closeBooking();
+
+});
+
+function updateBookingOptions() {
+
+  const tierSelect = document.getElementById("clientTier");
+  const subjectSelect = document.getElementById("clientSubject");
+
+  const tierValues = ["Basic","Standard","Premium"];
+  const subjectValues = ["RelationShip","Cheat","Divorce","Betrayal","Ghosting"];
+
+  const tierKeys = ["basic","standard","premium"];
+  const subjectOptionKeys = ["subject1","subject2","subject3","subject4","subject5"];
+
+  tierSelect.innerHTML = "";
+  subjectSelect.innerHTML = "";
+
+  tierValues.forEach((value,index) => {
+
+    const option = document.createElement("option");
+
+    option.value = value;
+
+    option.textContent = translate(tierKeys[index]);
+
+    tierSelect.appendChild(option);
+
+  });
+
+  subjectValues.forEach((value,index) => {
+
+    const option = document.createElement("option");
+
+    option.value = value;
+
+    option.textContent = translate(subjectOptionKeys[index]);
+
+    subjectSelect.appendChild(option);
+
+  });
+
+}
+
+function updateFaqAccessibility() {
+
+  document.querySelectorAll(".faq-item").forEach(item => {
+
+    const question = item.querySelector(".faq-question");
+
+    question.setAttribute(
+      "aria-expanded",
+      item.classList.contains("open") ? "true" : "false"
+    );
+
+  });
+
+}
+
+bookingForm.addEventListener("submit", event => {
+
+  event.preventDefault();
+
+  const name = document.getElementById("clientName").value.trim();
+  const contact = document.getElementById("clientContact").value.trim();
+
+  const tier = document.getElementById("clientTier").value;
+  const subject = document.getElementById("clientSubject").value;
+
+  const date = document.getElementById("clientDate").value;
+  const message = document.getElementById("clientMessage").value.trim();
+
+  const original = tiers[tier];
+  const finalPrice = discountedPrice(original);
+
+  const request = [
+
+    translate("requestHeading"),
+
+    "------------------------------",
+
+    translate("requestName") + ": " + name,
+
+    translate("requestContact") + ": " + contact,
+
+    translate("requestTier") + ": " + translate(tier.toLowerCase()),
+
+    translate("requestSubject") + ": " + translate(subjectKeys[subject]),
+
+    translate("requestDate") + ": " + (date || "-"),
+
+    translate("requestPrice") + ": " + displayMoney(finalPrice),
+
+    ...(PROMO_CONFIG.active ? [
+      translate("requestPromo") + ": " + PROMO_CONFIG.campaignName +
+      " (" + formatNumber(PROMO_CONFIG.discountPercent) + "%)"
+    ] : []),
+
+    translate("requestMessage") + ": " + (message || "-"),
+
+    "------------------------------",
+
+    translate("requestFooter"),
+
+    "Noman Siddiky | Relationship Adviser"
+
+  ];
+
+  preparedBooking = request.join("\n");
+
+  document.getElementById("bookingSuccess").style.display = "block";
+
+});
+
+async function copyBookingRequest() {
+
+  if (!preparedBooking) return;
+
+  try {
+
+    await navigator.clipboard.writeText(preparedBooking);
+
+    const button = document.querySelector("#bookingSuccess button");
+
+    button.textContent =
+      currentLanguage === "bn" ? "কপি হয়েছে!" : "Copied Successfully";
+
+    setTimeout(() => {
+      button.textContent = translate("copyRequest");
+    },2500);
+
+  } catch(error) {
+
+    const textarea = document.createElement("textarea");
+
+    textarea.value = preparedBooking;
+
+    document.body.appendChild(textarea);
+
+    textarea.select();
+
+    document.execCommand("copy");
+
+    textarea.remove();
+
+  }
+
+}
+
+
+/* =========================================================
+   PAYMENT COPY
+   ========================================================= */
+
+async function copyPayment(value, button) {
+
+  const label = button.querySelector("span");
+
+  const originalText = label.textContent;
+
+  try {
+
+    await navigator.clipboard.writeText(value);
+
+    label.textContent = translate("copied");
+
+  } catch(error) {
+
+    const textarea = document.createElement("textarea");
+
+    textarea.value = value;
+
+    document.body.appendChild(textarea);
+
+    textarea.select();
+
+    const copied = document.execCommand("copy");
+
+    textarea.remove();
+
+    label.textContent = copied
+      ? translate("copied")
+      : translate("copyFailed");
+
+  }
+
+  setTimeout(() => {
+
+    label.textContent = translate("copy");
+
+  },2000);
+
+}
+
+
+/* =========================================================
+   FAQ ACCORDION
+   ========================================================= */
+
+document.querySelectorAll(".faq-question").forEach(button => {
+
+  button.addEventListener("click", () => {
+
+    const item = button.closest(".faq-item");
+
+    const wasOpen = item.classList.contains("open");
+
+    document.querySelectorAll(".faq-item").forEach(faq => {
+
+      faq.classList.remove("open");
+
+    });
+
+    if (!wasOpen) item.classList.add("open");
+
+    updateFaqAccessibility();
+
+  });
+
+});
+
+
+/* =========================================================
+   MOBILE NAVIGATION
+   ========================================================= */
+
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+
+  navLinks.classList.toggle("open");
+
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    navLinks.classList.remove("open");
+
+  });
+
+});
+
+
+/* =========================================================
+   SCROLL REVEAL
+   ========================================================= */
+
+const revealObserver = new IntersectionObserver(entries => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+
+      entry.target.classList.add("visible");
+
+      revealObserver.unobserve(entry.target);
+
+    }
+
+  });
+
+}, {
+  threshold:0.10
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+  revealObserver.observe(element);
+
+});
+
+
+/* =========================================================
+   FESTIVE PARTICLES CANVAS
+   Vector snow and heart particles. No emoji characters.
+   ========================================================= */
+
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+let width,height;
+let particles = [];
+
+let mouse = {
+  x:-1000,
+  y:-1000,
+  wind:0
+};
+
+let targetWind = 0;
+
+function resizeCanvas() {
+
+  const dpr = Math.min(window.devicePixelRatio || 1,2);
+
+  width = window.innerWidth;
+  height = window.innerHeight;
+
+  canvas.width = width * dpr;
+  canvas.height = height * dpr;
+
+  canvas.style.width = width + "px";
+  canvas.style.height = height + "px";
+
+  ctx.setTransform(dpr,0,0,dpr,0,0);
+
+  createParticles();
+
+}
+
+function createParticles() {
+
+  particles = [];
+
+  const amount = Math.min(
+    Math.floor(width * height / 8500),
+    150
+  );
+
+  for (let i=0;i<amount;i++) {
+
+    particles.push({
+
+      x:Math.random()*width,
+      y:Math.random()*height,
+
+      size:Math.random()*2+0.5,
+
+      speed:Math.random()*0.45+0.15,
+
+      drift:Math.random()*0.5-0.25,
+
+      alpha:Math.random()*0.45+0.12,
+
+      type:Math.random()>0.76 ? "heart" : "snow",
+
+      phase:Math.random()*Math.PI*2,
+
+      rotation:Math.random()*Math.PI*2
+
+    });
+
+  }
+
+}
+
+function drawHeart(x,y,size,rotation,alpha) {
+
+  ctx.save();
+
+  ctx.translate(x,y);
+  ctx.rotate(rotation);
+  ctx.scale(size,size);
+
+  ctx.globalAlpha = alpha;
+
+  ctx.beginPath();
+
+  ctx.moveTo(0,0.35);
+
+  ctx.bezierCurveTo(-0.85,-0.25,-0.75,-0.95,0,-0.48);
+
+  ctx.bezierCurveTo(0.75,-0.95,0.85,-0.25,0,0.35);
+
+  ctx.fillStyle = "#c9a96e";
+
+  ctx.fill();
+
+  ctx.restore();
+
+}
+
+function animateParticles() {
+
+  ctx.clearRect(0,0,width,height);
+
+  mouse.wind += (targetWind-mouse.wind)*0.025;
+
+  const time = Date.now()*0.0005;
+
+  particles.forEach(p => {
+
+    const parallaxX = mouse.wind * (p.size*1.3);
+
+    p.y += p.speed;
+
+    p.x += p.drift + parallaxX;
+
+    p.phase += 0.012;
+
+    if (p.type === "snow") {
+
+      p.x += Math.sin(p.phase)*0.22;
+
+      const dx = p.x-mouse.x;
+      const dy = p.y-mouse.y;
+
+      const distance = Math.sqrt(dx*dx+dy*dy);
+
+      if (distance<110 && distance>0) {
+
+        const force = (110-distance)/110;
+
+        p.x += (dx/distance)*force*1.3;
+
+      }
+
+      ctx.beginPath();
+
+      ctx.arc(p.x,p.y,p.size,0,Math.PI*2);
+
+      ctx.fillStyle = `rgba(232,225,211,${p.alpha})`;
+
+      ctx.fill();
+
+    } else {
+
+      drawHeart(
+        p.x,
+        p.y,
+        p.size*2.1,
+        Math.sin(time+p.phase)*0.2,
+        p.alpha*0.65
+      );
+
+    }
+
+    if (p.y>height+10) {
+
+      p.y=-10;
+      p.x=Math.random()*width;
+
+    }
+
+    if (p.x>width+10) p.x=-10;
+
+    if (p.x<-10) p.x=width+10;
+
+  });
+
+  requestAnimationFrame(animateParticles);
+
+}
+
+window.addEventListener("resize",resizeCanvas);
+
+window.addEventListener("mousemove",event => {
+
+  mouse.x=event.clientX;
+  mouse.y=event.clientY;
+
+  targetWind=(event.clientX/width-0.5)*0.65;
+
+});
+
+window.addEventListener("mouseleave",() => {
+
+  mouse.x=-1000;
+  mouse.y=-1000;
+  targetWind=0;
+
+});
+
+window.addEventListener("touchmove",event => {
+
+  if (!event.touches.length) return;
+
+  mouse.x=event.touches[0].clientX;
+  mouse.y=event.touches[0].clientY;
+
+  targetWind=(mouse.x/width-0.5)*0.65;
+
+},{passive:true});
+
+
+/* =========================================================
+   INITIALIZATION
+   ========================================================= */
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+updateLanguage();
+
+resizeCanvas();
+
+animateParticles();
+
+</script>
+
+</body>
+</html>
